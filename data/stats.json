@@ -2,25 +2,25 @@
   "username": "ShivamSunny26",
   "updated": "2026-12-04",
   "repositories": 12,
-  "commits_3mo": 76,
+  "commits_3mo": 86,
   "issues": 0,
-  "contributions_1y": 253,
-  "current_streak": 0,
+  "contributions_1y": 263,
+  "current_streak": 1,
   "longest_streak": 4,
   "languages": [
     {
       "name": "Jupyter Notebook",
-      "percent": 51.7,
+      "percent": 51.6,
       "color": "#DA5B0B"
     },
     {
       "name": "JavaScript",
-      "percent": 17.4,
+      "percent": 17.6,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "percent": 16.2,
+      "percent": 16.1,
       "color": "#3572A5"
     },
     {
@@ -217,7 +217,7 @@
       4,
       0,
       0,
-      0
+      2
     ]
   ]
 }
