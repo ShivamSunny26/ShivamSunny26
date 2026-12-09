@@ -2,15 +2,15 @@
   "username": "ShivamSunny26",
   "updated": "2026-12-09",
   "repositories": 12,
-  "commits_3mo": 226,
+  "commits_3mo": 227,
   "issues": 0,
-  "contributions_1y": 407,
-  "current_streak": 5,
-  "longest_streak": 5,
+  "contributions_1y": 408,
+  "current_streak": 6,
+  "longest_streak": 6,
   "languages": [
     {
       "name": "Jupyter Notebook",
-      "percent": 46.3,
+      "percent": 46.2,
       "color": "#DA5B0B"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "Python",
-      "percent": 17.0,
+      "percent": 17.1,
       "color": "#3572A5"
     },
     {
@@ -215,7 +215,7 @@
       4,
       4,
       1,
-      0
+      1
     ]
   ]
 }
