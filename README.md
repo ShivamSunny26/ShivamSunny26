@@ -2,11 +2,11 @@
 
 <img src="assets/profile-banner.svg" alt="Shivam Kumar — Python Backend Developer" width="100%" />
 
-### Python Backend Developer · MCA Student
+<h2>Python Backend Developer · MCA Student</h2>
 
-Building practical backend systems with Python, FastAPI and PostgreSQL.
+<p>Building practical backend systems with Python, FastAPI and PostgreSQL.</p>
 
-[GitHub](https://github.com/ShivamSunny26) · [LinkedIn](https://www.linkedin.com/in/shivamkumar2607/)
+<p><a href="https://github.com/ShivamSunny26">GitHub</a> · <a href="https://www.linkedin.com/in/shivamkumar2607/">LinkedIn</a></p>
 
 </div>
 
