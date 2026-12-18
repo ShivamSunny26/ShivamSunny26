@@ -28,9 +28,9 @@ I'm an MCA student at **Pondicherry University** focused on backend engineering.
 | Project | What it does | Technologies |
 |---|---|---|
 | [Shree Om Jewellers](https://github.com/ShivamSunny26/Jewellery) | Mobile-first jewellery catalogue and shop-management platform with separate customer and admin applications. | FastAPI, PostgreSQL, SQLAlchemy, React, GraphQL |
-| [Campus Hustle](https://github.com/ShivamSunny26/campus) | Campus-focused laundry marketplace connecting students and service providers. | See repository documentation |
+| [Campus Hustle](https://github.com/ShivamSunny26/campus) | Backend foundation for a campus marketplace, including user, listing, offer, deal and messaging domain models. | FastAPI, PostgreSQL, SQLAlchemy, Redis |
 | [Smart Attendance Manager](https://github.com/ShivamSunny26/attendence_manager) | Face-recognition attendance workflow with a Streamlit interface and CSV reports. | Python, OpenCV, Streamlit, Pandas |
-| [Garbage Collection Platform](https://github.com/ShivamSunny26/Garbage_collector) | Multi-role waste collection and pickup-management platform. | FastAPI, PostgreSQL, React, Redis |
+| [Events & RSVP](https://github.com/ShivamSunny26/rsvp-part2) | Event discovery and RSVP application backed by Supabase. | Next.js, Supabase, PostgreSQL |
 
 ## Technical skills
 
