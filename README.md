@@ -1,16 +1,63 @@
 <div align="center">
 
-<a href="https://github.com/ShivamSunny26">
-  <img src="assets/dashboard.svg" alt="Shivam Kumar — Backend Developer, Data Analyst, Python Enthusiast" width="100%"/>
-</a>
+<img src="assets/profile-banner.svg" alt="Shivam Kumar — Python Backend Developer" width="100%" />
 
-<br/>
+### Python Backend Developer · MCA Student
 
-[![GitHub](https://img.shields.io/badge/GitHub-ShivamSunny26-181717?style=for-the-badge&logo=github)](https://github.com/ShivamSunny26)
-[![Campus Hustle](https://img.shields.io/badge/Campus_Hustle-Repository-10b981?style=for-the-badge&logo=github)](https://github.com/ShivamSunny26/campus)
-[![Just_share](https://img.shields.io/badge/Just__share-Repository-3b82f6?style=for-the-badge&logo=github)](https://github.com/ShivamSunny26/just_share)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shivamkumar2607/)
+Building practical backend systems with Python, FastAPI and PostgreSQL.
 
-<sub>The dashboard above is rebuilt automatically by GitHub Actions — commits, issues, contributions and language usage always reflect my real GitHub activity.</sub>
+[GitHub](https://github.com/ShivamSunny26) · [LinkedIn](https://www.linkedin.com/in/shivamkumar2607/)
 
 </div>
+
+---
+
+## About
+
+I'm an MCA student at **Pondicherry University** focused on backend engineering. I enjoy designing APIs, modelling relational data, implementing authentication and turning real-world workflows into maintainable software.
+
+- **Primary focus:** Python backend development
+- **Backend:** FastAPI, REST APIs, JWT authentication
+- **Data:** PostgreSQL, SQLAlchemy, Pydantic
+- **Tools:** Git, GitHub, Postman, pytest
+- **Currently improving:** API testing, database design, DSA and system design fundamentals
+- **Open to:** Backend Developer / Software Engineering internships (2027)
+
+## Featured projects
+
+| Project | What it does | Technologies |
+|---|---|---|
+| [Shree Om Jewellers](https://github.com/ShivamSunny26/Jewellery) | Mobile-first jewellery catalogue and shop-management platform with separate customer and admin applications. | FastAPI, PostgreSQL, SQLAlchemy, React, GraphQL |
+| [Campus Hustle](https://github.com/ShivamSunny26/campus) | Campus-focused laundry marketplace connecting students and service providers. | See repository documentation |
+| [Smart Attendance Manager](https://github.com/ShivamSunny26/attendence_manager) | Face-recognition attendance workflow with a Streamlit interface and CSV reports. | Python, OpenCV, Streamlit, Pandas |
+| [Garbage Collection Platform](https://github.com/ShivamSunny26/Garbage_collector) | Multi-role waste collection and pickup-management platform. | FastAPI, PostgreSQL, React, Redis |
+
+## Technical skills
+
+**Languages**  
+Python · SQL · JavaScript
+
+**Backend & APIs**  
+FastAPI · REST · JWT · Pydantic
+
+**Databases & ORM**  
+PostgreSQL · SQLAlchemy
+
+**Developer tools**  
+Git · GitHub · Postman · pytest
+
+## Learning now
+
+- Writing maintainable, testable backend services
+- Relational database modelling and query design
+- Data structures and algorithms
+- Core system design concepts
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/shivamkumar2607/)
+- [GitHub](https://github.com/ShivamSunny26)
+
+---
+
+<sub>Focused on learning by building, documenting engineering decisions and improving software quality.</sub>
