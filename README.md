@@ -6,7 +6,7 @@
 
 <p>Building practical backend systems with Python, FastAPI and PostgreSQL.</p>
 
-<p><a href="https://github.com/ShivamSunny26">GitHub</a> · <a href="https://www.linkedin.com/in/shivamkumar2607/">LinkedIn</a></p>
+<p><a href="https://github.com/ShivamSunny26">GitHub</a> · <a href="https://www.linkedin.com/in/shivamkumar2607/">LinkedIn</a> · <a href="https://portfolio-blond-chi-udgi2ejg97.vercel.app/">Portfolio</a></p>
 
 </div>
 
