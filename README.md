@@ -38,7 +38,7 @@ I'm an MCA student at **Pondicherry University** focused on backend engineering.
 Python · SQL · JavaScript
 
 **Backend & APIs**  
-FastAPI · REST · JWT · Pydantic
+FastAPI · REST · JWT · Pydantic · Pytest
 
 **Databases & ORM**  
 PostgreSQL · SQLAlchemy
