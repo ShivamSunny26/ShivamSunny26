@@ -46,13 +46,6 @@ PostgreSQL · SQLAlchemy
 **Developer tools**  
 Git · GitHub · Postman · pytest
 
-## Testing
-
-- **Automated testing:** pytest
-- **API testing:** FastAPI TestClient for endpoint and response validation
-- **Test practices:** fixtures, database-session setup, and checks for CRUD and search behavior
-- **Manual testing:** Postman for sending requests and inspecting API responses
-
 ## Learning now
 
 - Writing maintainable, testable backend services
