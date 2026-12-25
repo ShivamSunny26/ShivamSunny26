@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Shivam Kumar — Python Backend Developer" width="100%" />
+<img src="assets/profile-banner.svg" alt="Shivam Kumar — Backend Developer" width="100%" />
 
-<h2>Python Backend Developer · MCA Student</h2>
+<h2>Backend Developer · MCA Student</h2>
 
-<p>Building practical backend systems with Python, FastAPI and PostgreSQL.</p>
+<p>Building practical backend applications and APIs with Python, FastAPI and PostgreSQL.</p>
 
 <p><a href="https://github.com/ShivamSunny26">GitHub</a> · <a href="https://www.linkedin.com/in/shivamkumar2607/">LinkedIn</a> · <a href="https://portfolio-blond-chi-udgi2ejg97.vercel.app/">Portfolio</a></p>
 
@@ -18,10 +18,11 @@ I'm an MCA student at **Pondicherry University** focused on backend engineering.
 
 - **Primary focus:** Python backend development
 - **Backend:** FastAPI, REST APIs, JWT authentication
-- **Data:** PostgreSQL, SQLAlchemy, Pydantic
+- **Databases:** PostgreSQL, SQLAlchemy, relational data modelling
 - **Tools:** Git, GitHub, Postman, pytest
-- **Currently improving:** API testing, database design, DSA and system design fundamentals
-- **Open to:** Backend Developer / Software Engineering internships (2027)
+- **Currently strengthening:** Data structures and algorithms, API testing, database engineering and system design
+- **Exploring:** Scalability, caching, performance, distributed systems and backend architecture
+- **Open to:** Paid Backend Developer / Software Engineering internships (2027)
 
 ## Featured projects
 
@@ -38,20 +39,20 @@ I'm an MCA student at **Pondicherry University** focused on backend engineering.
 Python · SQL · JavaScript
 
 **Backend & APIs**  
-FastAPI · REST · JWT · Pydantic · Pytest
+FastAPI · REST APIs · JWT Authentication · Pydantic · Pytest
 
 **Databases & ORM**  
 PostgreSQL · SQLAlchemy
 
 **Developer tools**  
-Git · GitHub · Postman · pytest
+Git · GitHub · Postman
 
 ## Learning now
 
+- Data structures and algorithms for problem-solving
 - Writing maintainable, testable backend services
-- Relational database modelling and query design
-- Data structures and algorithms
-- Core system design concepts
+- Relational database design, indexing and query optimization
+- System design fundamentals, including scalability, caching and distributed systems
 
 ## Connect
 
