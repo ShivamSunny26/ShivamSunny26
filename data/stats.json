@@ -2,40 +2,40 @@
   "username": "ShivamSunny26",
   "updated": "2026-12-25",
   "repositories": 10,
-  "commits_3mo": 393,
+  "commits_3mo": 413,
   "issues": 0,
-  "contributions_1y": 638,
+  "contributions_1y": 666,
   "current_streak": 1,
   "longest_streak": 8,
   "languages": [
     {
       "name": "Python",
-      "percent": 42.4,
+      "percent": 42.7,
       "color": "#3572A5"
     },
     {
       "name": "CSS",
-      "percent": 24.3,
+      "percent": 24.1,
       "color": "#663399"
     },
     {
       "name": "JavaScript",
-      "percent": 21.6,
+      "percent": 21.5,
       "color": "#f1e05a"
     },
     {
       "name": "TypeScript",
-      "percent": 6.5,
+      "percent": 6.4,
       "color": "#3178c6"
     },
     {
       "name": "Jupyter Notebook",
-      "percent": 4.6,
+      "percent": 4.5,
       "color": "#DA5B0B"
     },
     {
       "name": "Others",
-      "percent": 0.6,
+      "percent": 0.8,
       "color": "#6e7681"
     }
   ],
@@ -215,7 +215,7 @@
       4,
       0,
       0,
-      1,
+      2,
       0,
       4
     ]
